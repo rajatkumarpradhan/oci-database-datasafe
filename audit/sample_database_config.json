@@ -1,0 +1,10 @@
+{
+  "_comment": "SIMULATED sample database config, hand-written to demo the auditor. Not an exported OCI object.",
+  "database": {
+    "db_workload": "OLTP", "compute_model": "ECPU", "compute_count": 2,
+    "storage_gb": 20, "is_free_tier": true, "auto_scaling": false,
+    "private_endpoint": true
+  },
+  "admin": {},
+  "datasafe": {"registered": true, "connection_type": "PRIVATE_ENDPOINT", "tls": true}
+}
